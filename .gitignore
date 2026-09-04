@@ -1,0 +1,10 @@
+/vendor/
+/var/
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/jwt/*.pem
+/public/bundles/
+composer.phar
+/phpunit.xml
+.phpunit.result.cache
